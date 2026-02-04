@@ -1,0 +1,14 @@
+{
+  "app": {
+    "versionCode": 250,
+    "versionName": "2.5.0",
+    "downloadURL": "https://tu_host/ManteApp.apk",
+    "novedades": "..."
+  },
+  "db": {
+    "dbVersion": 247,
+    "dbName": "posiciones.db",
+    "downloadURL": "https://tu_host/posiciones.db",
+    "notes": "..."
+  }
+}
